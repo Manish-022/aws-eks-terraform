@@ -38,3 +38,8 @@ variable "public_access_cidrs" {
   description = "Allowed CIDR blocks for EKS public API access"
   type        = list(string)
 }
+
+variable "console_role_arn" {
+  description = "IAM role ARN for AWS Console access to EKS"
+  type        = string
+}

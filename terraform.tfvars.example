@@ -5,3 +5,5 @@ vpc_cidr            = "10.0.0.0/16"
 instance_type       = "t3.small"
 node_group_name     = "pathnex-workers"
 public_access_cidrs = ["203.0.113.10/32"]
+
+console_role_arn = "arn:aws:iam::123456789012:role/YourConsoleRole"
